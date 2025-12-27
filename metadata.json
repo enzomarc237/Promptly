@@ -1,0 +1,8 @@
+{
+  "name": "Promptly Hub",
+  "description": "A sophisticated AI prompt engineering platform for creating, discovering, and optimizing prompts using the latest Gemini models with deep reasoning and search grounding.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
